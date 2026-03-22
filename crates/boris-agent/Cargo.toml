@@ -1,0 +1,7 @@
+[package]
+name = "boris-agent"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+smol = { workspace = true }

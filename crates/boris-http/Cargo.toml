@@ -1,0 +1,6 @@
+[package]
+name = "boris-http"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
